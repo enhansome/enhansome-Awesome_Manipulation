@@ -17,11 +17,11 @@
                 "id": 16256144,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T03:43:59Z",
-                "open_issues": 638,
+                "last_commit": "2026-12-03T08:11:11Z",
+                "open_issues": 625,
                 "owner": "RobotLocomotion",
                 "repo": "drake",
-                "stars": 4267,
+                "stars": 4266,
                 "topics": [
                   "drake",
                   "robotics"
@@ -45,7 +45,7 @@
                 "open_issues": 14,
                 "owner": "NxRLab",
                 "repo": "ModernRobotics",
-                "stars": 3093,
+                "stars": 3096,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -130,11 +130,11 @@
                     "id": 1142100486,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-02T06:07:40Z",
-                    "open_issues": 3,
+                    "last_commit": "2026-12-03T10:38:27Z",
+                    "open_issues": 6,
                     "owner": "ImChong",
                     "repo": "Robotics_Notebooks",
-                    "stars": 915,
+                    "stars": 932,
                     "topics": []
                   },
                   "first_seen": "2026-11-09T19:09:45.183Z"
@@ -166,7 +166,7 @@
               "title": "Books/Tutorials - ML-based"
             }
           ],
-          "description": null,
+          "description": "Please also refer to Video-Tutorials",
           "node_type": "group",
           "title": "Books/Tutorials"
         },
@@ -218,29 +218,8 @@
       "title": "Good to Start 🤓"
     },
     {
-      "description": null,
+      "description": "See also: embodied.guide · LeRobotDepot · Robot descriptions · Gepetto-Example Robot Data",
       "items": [
-        {
-          "node_type": "item",
-          "title": "See also: LeRobotDepot",
-          "description": "Robot descriptions · Gepetto-Example Robot Data",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "LeRobotDepot is a community-driven repository listing open-source hardware, components, and 3D-printable projects compatible with the LeRobot library. It helps users easily discover, build, and contribute to affordable, accessible robotics solutions powered by state-of-the-art AI.",
-            "homepage": null,
-            "id": 950867682,
-            "language": null,
-            "license": "MIT",
-            "last_commit": "2026-12-01T23:51:53Z",
-            "open_issues": 23,
-            "owner": "maximilienroberti",
-            "repo": "lerobotdepot",
-            "stars": 264,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T20:25:12.124Z"
-        },
         {
           "children": [
             {
@@ -259,7 +238,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -283,7 +262,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -307,7 +286,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -331,7 +310,7 @@
                 "open_issues": 23,
                 "owner": "pollen-robotics",
                 "repo": "AmazingHand",
-                "stars": 2586,
+                "stars": 2590,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -352,7 +331,7 @@
                 "open_issues": 3,
                 "owner": "dexsuite",
                 "repo": "dex-urdf",
-                "stars": 391,
+                "stars": 392,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -396,7 +375,7 @@
                 "open_issues": 1,
                 "owner": "leap-hand",
                 "repo": "LEAP_Hand_Sim",
-                "stars": 216,
+                "stars": 217,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -455,7 +434,7 @@
                 "id": 1041113137,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T01:13:19Z",
+                "last_commit": "2026-12-03T01:55:04Z",
                 "open_issues": 0,
                 "owner": "ROBOTIS-GIT",
                 "repo": "robotis_hand",
@@ -526,7 +505,7 @@
                 "open_issues": 3,
                 "owner": "sharpa-robotics",
                 "repo": "sharpa-urdf-usd-xml",
-                "stars": 31,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -543,7 +522,7 @@
                 "id": 610710481,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T06:00:54Z",
+                "last_commit": "2026-12-03T06:00:50Z",
                 "open_issues": 12,
                 "owner": "SCHUNK-SE-Co-KG",
                 "repo": "schunk_svh_ros_driver",
@@ -637,7 +616,7 @@
               "first_seen": "2026-08-28T20:25:12.124Z"
             }
           ],
-          "description": "See also: Humanoid Hands Guide · DexURDF",
+          "description": "See also: embodied.guide (Robot Hands) · Humanoid Hands Guide · DexURDF",
           "node_type": "group",
           "title": "End-Effectors"
         },
@@ -755,7 +734,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -828,7 +807,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -852,7 +831,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -876,7 +855,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -900,7 +879,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -924,7 +903,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -962,6 +941,27 @@
           "children": [
             {
               "node_type": "item",
+              "title": "XLeRobot",
+              "description": "Vector-Wangel/XLeRobot",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "XLeRobot: Practical Dual-Arm Mobile Home Robot for $660",
+                "homepage": "https://xlerobot.readthedocs.io",
+                "id": 972979883,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-01T21:20:12Z",
+                "open_issues": 43,
+                "owner": "Vector-Wangel",
+                "repo": "XLeRobot",
+                "stars": 5899,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
+            },
+            {
+              "node_type": "item",
               "title": "Tokyo Robotics, Torobo",
               "description": "MJCF",
               "children": [],
@@ -976,7 +976,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -986,9 +986,71 @@
             },
             {
               "node_type": "item",
+              "title": "OpenArm",
+              "description": "enactic/openarm",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.",
+                "homepage": "https://openarm.dev",
+                "id": 864777463,
+                "language": "MDX",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-30T11:03:46Z",
+                "open_issues": 17,
+                "owner": "enactic",
+                "repo": "openarm",
+                "stars": 3748,
+                "topics": [
+                  "bilateral-teleoperation",
+                  "force-feedback",
+                  "genesis",
+                  "gravity-compensation",
+                  "humanoid-robot",
+                  "imitation-learning",
+                  "machine-learning",
+                  "moveit2",
+                  "mujoco",
+                  "open-source",
+                  "openarm",
+                  "python",
+                  "reinforcement-learning",
+                  "robot",
+                  "robot-arm",
+                  "robotics",
+                  "ros2",
+                  "teleoperation"
+                ]
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
+            },
+            {
+              "node_type": "item",
               "title": "Trossen Robotics, ALOHA",
               "description": "Github · MJCF · Trossen-MuJoCo",
-              "children": [],
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "[AlohaMini]((https://github.com/liyiteng/alohamini",
+                  "description": "liyiteng/AlohaMini",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Open-Source Dual-Arm Mobile Robot with Motorized Lift",
+                    "homepage": null,
+                    "id": 1088881030,
+                    "language": "Python",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-11-19T16:51:07Z",
+                    "open_issues": 7,
+                    "owner": "liyiteng",
+                    "repo": "AlohaMini",
+                    "stars": 1120,
+                    "topics": []
+                  },
+                  "first_seen": "2026-12-03T10:40:12.147Z"
+                }
+              ],
               "repo_info": {
                 "archived": false,
                 "description": null,
@@ -1004,6 +1066,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "I2RT",
+              "description": "i2rt-robotics/i2rt",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 939213919,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-25T16:42:35Z",
+                "open_issues": 10,
+                "owner": "i2rt-robotics",
+                "repo": "i2rt",
+                "stars": 186,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
             },
             {
               "node_type": "item",
@@ -1063,7 +1146,7 @@
                 "open_issues": 65,
                 "owner": "tork-a",
                 "repo": "rtmros_nextage",
-                "stars": 34,
+                "stars": 33,
                 "topics": []
               },
               "first_seen": "2026-11-09T19:09:45.183Z"
@@ -1154,7 +1237,7 @@
                 "open_issues": 0,
                 "owner": "linchangyi1",
                 "repo": "Awesome-Touch",
-                "stars": 801,
+                "stars": 802,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -1182,7 +1265,7 @@
                 "open_issues": 78,
                 "owner": "google-deepmind",
                 "repo": "mujoco_menagerie",
-                "stars": 4474,
+                "stars": 4493,
                 "topics": [
                   "mujoco",
                   "robotics"
@@ -1499,7 +1582,7 @@
                 "open_issues": 4,
                 "owner": "FlexiTac",
                 "repo": "FlexiTac",
-                "stars": 197,
+                "stars": 199,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -1820,7 +1903,7 @@
                 "open_issues": 11,
                 "owner": "j96w",
                 "repo": "DexCap",
-                "stars": 427,
+                "stars": 428,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -1841,7 +1924,7 @@
                 "open_issues": 3,
                 "owner": "dexsuite",
                 "repo": "dex-urdf",
-                "stars": 391,
+                "stars": 392,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -2017,7 +2100,7 @@
                 "open_issues": 0,
                 "owner": "linchangyi1",
                 "repo": "Awesome-Touch",
-                "stars": 801,
+                "stars": 802,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -2055,7 +2138,7 @@
                 "id": 538909430,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-30T15:00:31Z",
+                "last_commit": "2026-12-02T08:43:07Z",
                 "open_issues": 0,
                 "owner": "YanjieZe",
                 "repo": "Paper-List",
@@ -2292,7 +2375,7 @@
                 "id": 1143766032,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T00:19:42Z",
+                "last_commit": "2026-12-02T09:20:45Z",
                 "open_issues": 0,
                 "owner": "cold-young",
                 "repo": "robotics_paper_daily",
@@ -2345,7 +2428,7 @@
                 "open_issues": 107,
                 "owner": "AtsushiSakai",
                 "repo": "PythonRobotics",
-                "stars": 31013,
+                "stars": 31020,
                 "topics": [
                   "algorithm",
                   "animation",
@@ -2379,11 +2462,11 @@
                 "id": 16256144,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T03:43:59Z",
-                "open_issues": 638,
+                "last_commit": "2026-12-03T08:11:11Z",
+                "open_issues": 625,
                 "owner": "RobotLocomotion",
                 "repo": "drake",
-                "stars": 4267,
+                "stars": 4266,
                 "topics": [
                   "drake",
                   "robotics"
@@ -2426,10 +2509,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-12-01T17:50:27Z",
-                "open_issues": 68,
+                "open_issues": 69,
                 "owner": "petercorke",
                 "repo": "robotics-toolbox-python",
-                "stars": 3606,
+                "stars": 3610,
                 "topics": [
                   "dynamics",
                   "hessian",
@@ -2463,7 +2546,7 @@
                 "open_issues": 14,
                 "owner": "NxRLab",
                 "repo": "ModernRobotics",
-                "stars": 3093,
+                "stars": 3096,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -2601,10 +2684,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T07:41:03Z",
-                "open_issues": 145,
+                "open_issues": 144,
                 "owner": "ARISE-Initiative",
                 "repo": "robosuite",
-                "stars": 2727,
+                "stars": 2729,
                 "topics": [
                   "physics-simulation",
                   "reinforcement-learning",
@@ -2636,7 +2719,7 @@
                     "open_issues": 59,
                     "owner": "sylvestf",
                     "repo": "LIBERO-plus",
-                    "stars": 505,
+                    "stars": 506,
                     "topics": []
                   },
                   "first_seen": "2026-10-11T15:05:19.866Z"
@@ -2657,7 +2740,7 @@
                     "open_issues": 30,
                     "owner": "Zxy-MLlab",
                     "repo": "LIBERO-PRO",
-                    "stars": 371,
+                    "stars": 372,
                     "topics": []
                   },
                   "first_seen": "2026-10-11T15:05:19.866Z"
@@ -2785,10 +2868,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2025-03-15T12:14:04Z",
-                "open_issues": 108,
+                "open_issues": 109,
                 "owner": "Lifelong-Robot-Learning",
                 "repo": "LIBERO",
-                "stars": 2589,
+                "stars": 2593,
                 "topics": [
                   "benchmark",
                   "imitation-learning",
@@ -2835,10 +2918,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-12-01T18:28:14Z",
-                "open_issues": 22,
+                "open_issues": 24,
                 "owner": "Farama-Foundation",
                 "repo": "Metaworld",
-                "stars": 1910,
+                "stars": 1912,
                 "topics": [
                   "benchmark-environments",
                   "meta-rl",
@@ -2864,7 +2947,7 @@
                 "open_issues": 74,
                 "owner": "RoboVerseOrg",
                 "repo": "RoboVerse",
-                "stars": 1884,
+                "stars": 1886,
                 "topics": [
                   "imitation-learning",
                   "reinforcement-learning",
@@ -2907,11 +2990,11 @@
                 "id": 439439857,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T21:18:57Z",
+                "last_commit": "2026-12-02T23:56:42Z",
                 "open_issues": 309,
                 "owner": "StanfordVL",
                 "repo": "BEHAVIOR-1K",
-                "stars": 1816,
+                "stars": 1815,
                 "topics": [
                   "benchmark",
                   "embodied-ai",
@@ -2937,7 +3020,7 @@
                 "open_issues": 34,
                 "owner": "simpler-env",
                 "repo": "SimplerEnv",
-                "stars": 1191,
+                "stars": 1192,
                 "topics": [
                   "computer-vision",
                   "embodied-ai",
@@ -3000,7 +3083,7 @@
                 "open_issues": 15,
                 "owner": "google-research",
                 "repo": "ravens",
-                "stars": 628,
+                "stars": 627,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -3057,7 +3140,7 @@
                 "open_issues": 10,
                 "owner": "seohongpark",
                 "repo": "ogbench",
-                "stars": 525,
+                "stars": 527,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -3217,7 +3300,7 @@
                 "open_issues": 11,
                 "owner": "autobio-bench",
                 "repo": "AutoBio",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -3285,7 +3368,7 @@
                     "open_issues": 16,
                     "owner": "NVlabs",
                     "repo": "RoboLab",
-                    "stars": 653,
+                    "stars": 655,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -3499,7 +3582,7 @@
                 "open_issues": 76,
                 "owner": "RoboTwin-Platform",
                 "repo": "RoboTwin",
-                "stars": 3092,
+                "stars": 3094,
                 "topics": [
                   "benchmark",
                   "data-generator",
@@ -3661,7 +3744,7 @@
                 "id": 887941772,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-12-01T06:23:09Z",
+                "last_commit": "2026-12-02T19:58:09Z",
                 "open_issues": 1,
                 "owner": "vhartman",
                 "repo": "multirobot-pathplanning-benchmark",
@@ -3686,7 +3769,7 @@
                 "open_issues": 0,
                 "owner": "RobotControlStack",
                 "repo": "duobench",
-                "stars": 27,
+                "stars": 28,
                 "topics": [
                   "benchmark",
                   "bimanual-manipulation",
@@ -3869,8 +3952,8 @@
                 "id": 488313408,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-09-23T20:05:14Z",
-                "open_issues": 33,
+                "last_commit": "2026-12-03T07:39:17Z",
+                "open_issues": 34,
                 "owner": "SarahWeiii",
                 "repo": "CoACD",
                 "stars": 1231,
@@ -3919,8 +4002,8 @@
                 "id": 27596602,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T23:31:24Z",
-                "open_issues": 60,
+                "last_commit": "2026-12-02T17:07:58Z",
+                "open_issues": 58,
                 "owner": "coal-library",
                 "repo": "coal",
                 "stars": 673,
@@ -3999,10 +4082,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-21T00:19:20Z",
-                    "open_issues": 14,
+                    "open_issues": 18,
                     "owner": "NVlabs",
                     "repo": "curobo",
-                    "stars": 2060,
+                    "stars": 2062,
                     "topics": [
                       "cuda",
                       "inverse-kinematics",
@@ -4157,7 +4240,7 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2025-05-15T10:15:40Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "A-make",
                 "repo": "awesome-control-theory",
                 "stars": 878,
@@ -4198,7 +4281,7 @@
             {
               "node_type": "item",
               "title": "mjctrl",
-              "description": "kevinzakka/mjctrl",
+              "description": "MuJoCo",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4226,7 +4309,7 @@
             {
               "node_type": "item",
               "title": "dm_robotics",
-              "description": "google-deepmind/dm_robotics",
+              "description": "MuJoCo",
               "children": [],
               "repo_info": {
                 "archived": true,
@@ -4247,7 +4330,7 @@
             {
               "node_type": "item",
               "title": "placo",
-              "description": "Rhoban/placo",
+              "description": "Pinocchio",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4293,7 +4376,7 @@
             {
               "node_type": "item",
               "title": "robot-control-stack",
-              "description": "RobotControlStack/robot-control-stack",
+              "description": "MuJoCo",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -4435,7 +4518,7 @@
                 "open_issues": 0,
                 "owner": "alibaba-damo-academy",
                 "repo": "RynnMotion",
-                "stars": 36,
+                "stars": 37,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -4517,6 +4600,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RobustMovers",
+              "description": "Pinocchio",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Implementation of different robust controllers and adaptive controllers for robotic manipulators",
+                "homepage": null,
+                "id": 889196819,
+                "language": "C++",
+                "license": "GPL-3.0",
+                "last_commit": "2025-05-10T20:01:22Z",
+                "open_issues": 0,
+                "owner": "roahmlab",
+                "repo": "RobustMovers",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
             }
           ],
           "description": null,
@@ -4567,7 +4671,7 @@
                     "open_issues": 0,
                     "owner": "StanfordASL",
                     "repo": "cbfpy",
-                    "stars": 230,
+                    "stars": 231,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -4688,7 +4792,7 @@
                 "open_issues": 55,
                 "owner": "leggedrobotics",
                 "repo": "ocs2",
-                "stars": 1546,
+                "stars": 1547,
                 "topics": [
                   "control",
                   "mpc",
@@ -4824,6 +4928,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "HSBC-Robust-Learning",
+              "description": "asu-iris/HSBC-Robust-Learning",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Published Version of HSBC",
+                "homepage": null,
+                "id": 990260738,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2025-06-02T18:00:52Z",
+                "open_issues": 0,
+                "owner": "asu-iris",
+                "repo": "HSBC-Robust-Learning",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
             }
           ],
           "description": null,
@@ -4848,7 +4973,7 @@
                 "open_issues": 1,
                 "owner": "agentic-learning-ai-lab",
                 "repo": "adajepa",
-                "stars": 202,
+                "stars": 203,
                 "topics": [
                   "jepa",
                   "planning",
@@ -4977,7 +5102,7 @@
                 "open_issues": 55,
                 "owner": "leggedrobotics",
                 "repo": "ocs2",
-                "stars": 1546,
+                "stars": 1547,
                 "topics": [
                   "control",
                   "mpc",
@@ -4999,11 +5124,11 @@
                 "id": 55497573,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T18:30:04Z",
-                "open_issues": 80,
+                "last_commit": "2026-12-03T10:32:58Z",
+                "open_issues": 79,
                 "owner": "acados",
                 "repo": "acados",
-                "stars": 1535,
+                "stars": 1541,
                 "topics": [
                   "control",
                   "differentiable-model-predictive-control",
@@ -5039,8 +5164,8 @@
                 "id": 506181507,
                 "language": "C++",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T23:34:27Z",
-                "open_issues": 19,
+                "last_commit": "2026-12-02T09:09:30Z",
+                "open_issues": 18,
                 "owner": "Simple-Robotics",
                 "repo": "aligator",
                 "stars": 349,
@@ -5117,10 +5242,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-21T00:19:20Z",
-                "open_issues": 14,
+                "open_issues": 18,
                 "owner": "NVlabs",
                 "repo": "curobo",
-                "stars": 2060,
+                "stars": 2062,
                 "topics": [
                   "cuda",
                   "inverse-kinematics",
@@ -5328,7 +5453,7 @@
                 "id": 756904357,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T16:33:02Z",
+                "last_commit": "2026-12-02T16:28:35Z",
                 "open_issues": 32,
                 "owner": "agimus-project",
                 "repo": "agimus-controller",
@@ -5381,11 +5506,11 @@
                 "id": 572952605,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T18:56:23Z",
+                "last_commit": "2026-12-03T10:30:02Z",
                 "open_issues": 70,
                 "owner": "google-deepmind",
                 "repo": "mujoco_mpc",
-                "stars": 1781,
+                "stars": 1783,
                 "topics": [
                   "model-predictive-control",
                   "motor-control",
@@ -5676,7 +5801,7 @@
                 "open_issues": 2,
                 "owner": "lagadic",
                 "repo": "visp",
-                "stars": 951,
+                "stars": 953,
                 "topics": [
                   "c-plus-plus",
                   "computer-vision",
@@ -5710,7 +5835,7 @@
                     "id": 174679444,
                     "language": "Jupyter Notebook",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-26T12:50:16Z",
+                    "last_commit": "2026-12-02T12:12:36Z",
                     "open_issues": 1,
                     "owner": "RussTedrake",
                     "repo": "manipulation",
@@ -5748,11 +5873,11 @@
                 "id": 16256144,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T03:43:59Z",
-                "open_issues": 638,
+                "last_commit": "2026-12-03T08:11:11Z",
+                "open_issues": 625,
                 "owner": "RobotLocomotion",
                 "repo": "drake",
-                "stars": 4267,
+                "stars": 4266,
                 "topics": [
                   "drake",
                   "robotics"
@@ -5778,10 +5903,10 @@
                     "language": "C++",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-11-24T14:16:41Z",
-                    "open_issues": 22,
+                    "open_issues": 23,
                     "owner": "loco-3d",
                     "repo": "crocoddyl",
-                    "stars": 1337,
+                    "stars": 1338,
                     "topics": [
                       "code-generation",
                       "conda",
@@ -5913,6 +6038,27 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "RobustMovers",
+                  "description": "roahmlab/RobustMovers",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Implementation of different robust controllers and adaptive controllers for robotic manipulators",
+                    "homepage": null,
+                    "id": 889196819,
+                    "language": "C++",
+                    "license": "GPL-3.0",
+                    "last_commit": "2025-05-10T20:01:22Z",
+                    "open_issues": 0,
+                    "owner": "roahmlab",
+                    "repo": "RobustMovers",
+                    "stars": 3,
+                    "topics": []
+                  },
+                  "first_seen": "2026-12-03T10:40:12.147Z"
                 }
               ],
               "repo_info": {
@@ -5923,10 +6069,10 @@
                 "language": "C++",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-12-01T05:01:11Z",
-                "open_issues": 107,
+                "open_issues": 108,
                 "owner": "stack-of-tasks",
                 "repo": "pinocchio",
-                "stars": 3896,
+                "stars": 3900,
                 "topics": [
                   "analytical-derivatives",
                   "automatic-differentiation",
@@ -5962,10 +6108,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-21T00:19:20Z",
-                "open_issues": 14,
+                "open_issues": 18,
                 "owner": "NVlabs",
                 "repo": "curobo",
-                "stars": 2060,
+                "stars": 2062,
                 "topics": [
                   "cuda",
                   "inverse-kinematics",
@@ -6003,7 +6149,85 @@
               "node_type": "item",
               "title": "adam",
               "description": "gbionics/adam",
-              "children": [],
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "adam",
+                  "description": "gbionics/adam",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "adam implements a collection of algorithms for calculating rigid-body dynamics in Jax, CasADi, PyTorch, and Numpy.",
+                    "homepage": "https://adam-docs.readthedocs.io/en/latest/",
+                    "id": 370610855,
+                    "language": "Python",
+                    "license": "BSD-3-Clause",
+                    "last_commit": "2026-12-02T13:33:13Z",
+                    "open_issues": 11,
+                    "owner": "gbionics",
+                    "repo": "adam",
+                    "stars": 231,
+                    "topics": [
+                      "adam-robotics",
+                      "automatic-differentiation",
+                      "casadi",
+                      "jax",
+                      "motion-planning",
+                      "numpy",
+                      "optimization",
+                      "python",
+                      "pytorch",
+                      "reinforcement-learning",
+                      "rigid-body-dynamics",
+                      "robotics",
+                      "urdf"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T20:25:12.124Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "jaxsim",
+                  "description": "gbionics/jaxsim",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A differentiable physics engine and multibody dynamics library for control and robot learning.",
+                    "homepage": "https://jaxsim.readthedocs.io/",
+                    "id": 454087931,
+                    "language": "Python",
+                    "license": "BSD-3-Clause",
+                    "last_commit": "2026-12-01T14:50:03Z",
+                    "open_issues": 0,
+                    "owner": "gbionics",
+                    "repo": "jaxsim",
+                    "stars": 209,
+                    "topics": [
+                      "aba",
+                      "ad",
+                      "automatic-differentiation",
+                      "crba",
+                      "dynamics",
+                      "featherstone",
+                      "jacobian",
+                      "jax",
+                      "jit",
+                      "kinematics",
+                      "ode",
+                      "physics",
+                      "physics-engine",
+                      "rigid-body-dynamics",
+                      "rnea",
+                      "robotics",
+                      "robotics-control",
+                      "robotics-simulation",
+                      "simulation",
+                      "simulation-modeling"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T20:25:12.124Z"
+                }
+              ],
               "repo_info": {
                 "archived": false,
                 "description": "adam implements a collection of algorithms for calculating rigid-body dynamics in Jax, CasADi, PyTorch, and Numpy.",
@@ -6011,7 +6235,7 @@
                 "id": 370610855,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T17:12:51Z",
+                "last_commit": "2026-12-02T13:33:13Z",
                 "open_issues": 11,
                 "owner": "gbionics",
                 "repo": "adam",
@@ -6177,7 +6401,7 @@
                 "id": 1005209145,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-12-01T08:42:31Z",
+                "last_commit": "2026-12-03T08:40:50Z",
                 "open_issues": 0,
                 "owner": "Tadinu",
                 "repo": "awesome_mujoco",
@@ -6287,7 +6511,7 @@
                 "open_issues": 1,
                 "owner": "leggedrobotics",
                 "repo": "robotic_world_model",
-                "stars": 745,
+                "stars": 746,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -6357,10 +6581,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-21T00:19:20Z",
-                "open_issues": 14,
+                "open_issues": 18,
                 "owner": "NVlabs",
                 "repo": "curobo",
-                "stars": 2060,
+                "stars": 2062,
                 "topics": [
                   "cuda",
                   "inverse-kinematics",
@@ -6411,7 +6635,7 @@
                 "open_issues": 32,
                 "owner": "chungmin99",
                 "repo": "pyroki",
-                "stars": 1827,
+                "stars": 1829,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -6419,7 +6643,7 @@
             {
               "node_type": "item",
               "title": "mink",
-              "description": "kevinzakka/mink",
+              "description": "MuJoCo",
               "children": [
                 {
                   "node_type": "item",
@@ -6555,7 +6779,7 @@
                 "open_issues": 24,
                 "owner": "UM-ARM-Lab",
                 "repo": "pytorch_kinematics",
-                "stars": 828,
+                "stars": 830,
                 "topics": [
                   "differentiable-programming",
                   "jacobian",
@@ -6622,8 +6846,32 @@
             },
             {
               "node_type": "item",
+              "title": "roboplan",
+              "description": "Pinocchio",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Modern robot motion planning library based on Pinocchio.",
+                "homepage": "https://roboplan.readthedocs.io",
+                "id": 985412520,
+                "language": "C++",
+                "license": "MIT",
+                "last_commit": "2026-11-24T17:44:14Z",
+                "open_issues": 17,
+                "owner": "open-planning",
+                "repo": "roboplan",
+                "stars": 487,
+                "topics": [
+                  "manipulation",
+                  "motion-planning"
+                ]
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
               "title": "placo",
-              "description": "Rhoban/placo",
+              "description": "Pinocchio",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -6643,27 +6891,6 @@
             },
             {
               "node_type": "item",
-              "title": "ssik",
-              "description": "personalrobotics/ssik",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Analytical inverse kinematics for 6R and 7R revolute arms. Returns every IK branch at machine-precision FK closure. Ships per-arm build artifacts; covers non-Pieper 6R and non-SRS 7R geometries.",
-                "homepage": null,
-                "id": 1215108786,
-                "language": "Python",
-                "license": "BSD-3-Clause",
-                "last_commit": "2026-11-16T04:51:01Z",
-                "open_issues": 64,
-                "owner": "personalrobotics",
-                "repo": "ssik",
-                "stars": 201,
-                "topics": []
-              },
-              "first_seen": "2026-11-09T19:09:45.183Z"
-            },
-            {
-              "node_type": "item",
               "title": "kinpy",
               "description": "neka-nat/kinpy",
               "children": [],
@@ -6675,7 +6902,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-21T00:24:34Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "neka-nat",
                 "repo": "kinpy",
                 "stars": 181,
@@ -6691,27 +6918,6 @@
                   "sdf",
                   "urdf"
                 ]
-              },
-              "first_seen": "2026-08-28T20:25:12.124Z"
-            },
-            {
-              "node_type": "item",
-              "title": "EAIK",
-              "description": "OstermD/EAIK",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "EAIK: A Toolbox for Efficient Analytical Inverse Kinematics by Subproblem Decomposition",
-                "homepage": "https://ostermd.github.io/EAIK/",
-                "id": 784295894,
-                "language": "C++",
-                "license": "BSD-3-Clause",
-                "last_commit": "2026-06-16T10:10:38Z",
-                "open_issues": 12,
-                "owner": "OstermD",
-                "repo": "EAIK",
-                "stars": 178,
-                "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
             },
@@ -6740,6 +6946,69 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "IKLink",
+                  "description": "uwgraphics/IKLink",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "This method generates motions for a robotic arm to track end-effector trajectories of any complexity. ",
+                    "homepage": null,
+                    "id": 750393783,
+                    "language": "Rust",
+                    "license": "MIT",
+                    "last_commit": "2025-02-08T02:17:27Z",
+                    "open_issues": 0,
+                    "owner": "uwgraphics",
+                    "repo": "IKLink",
+                    "stars": 29,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-28T20:25:12.124Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "arm_coverage",
+                  "description": "uwgraphics/arm_coverage",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": null,
+                    "homepage": null,
+                    "id": 923209298,
+                    "language": "C",
+                    "license": "MIT",
+                    "last_commit": "2025-05-17T20:51:03Z",
+                    "open_issues": 0,
+                    "owner": "uwgraphics",
+                    "repo": "arm_coverage",
+                    "stars": 15,
+                    "topics": []
+                  },
+                  "first_seen": "2026-12-03T10:40:12.147Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "minReconfigTaskSpaceTracking",
+                  "description": "ZJUTongYang/minReconfigTaskSpaceTracking",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": null,
+                    "homepage": null,
+                    "id": 463880404,
+                    "language": "MATLAB",
+                    "license": null,
+                    "last_commit": "2022-02-26T14:55:58Z",
+                    "open_issues": 0,
+                    "owner": "ZJUTongYang",
+                    "repo": "minReconfigTaskSpaceTracking",
+                    "stars": 5,
+                    "topics": []
+                  },
+                  "first_seen": "2026-12-03T10:40:12.147Z"
                 }
               ],
               "repo_info": {
@@ -6804,7 +7073,7 @@
             {
               "node_type": "item",
               "title": "LoIK",
-              "description": "Simple-Robotics/LoIK",
+              "description": "Pinocchio",
               "children": [],
               "repo_info": {
                 "archived": false,
@@ -6910,29 +7179,6 @@
             },
             {
               "node_type": "item",
-              "title": "FABRICS",
-              "description": "NVlabs/FABRICS",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "FABRICS",
-                "homepage": null,
-                "id": 988020640,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2025-09-09T21:14:15Z",
-                "open_issues": 28,
-                "owner": "NVlabs",
-                "repo": "FABRICS",
-                "stars": 97,
-                "topics": [
-                  "nvidia-warp"
-                ]
-              },
-              "first_seen": "2026-08-28T20:25:12.124Z"
-            },
-            {
-              "node_type": "item",
               "title": "cricket",
               "description": "CoMMALab/cricket",
               "children": [],
@@ -6979,6 +7225,135 @@
             },
             {
               "node_type": "item",
+              "title": "ManipulaPy",
+              "description": "boelnasr/ManipulaPy",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "ManipulaPy is a modular, GPU-accelerated Python package for robotic manipulator simulation, planning, control, and perception. It supports kinematics, dynamics, path planning, control strategies, PyBullet simulation, and even 3D vision with stereo processing and YOLO-based obstacle detection.",
+                "homepage": "https://manipulapy.readthedocs.io/",
+                "id": 726970423,
+                "language": "Python",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-30T14:55:55Z",
+                "open_issues": 12,
+                "owner": "boelnasr",
+                "repo": "ManipulaPy",
+                "stars": 24,
+                "topics": [
+                  "computer-vision",
+                  "cuda",
+                  "inverse-kinematics",
+                  "kinematics",
+                  "manipulator-robotics",
+                  "motion-planning",
+                  "pybullet",
+                  "robotics-control",
+                  "robotics-kinematics",
+                  "robotics-libraries",
+                  "robotics-simulation",
+                  "robotics-toolbox",
+                  "simulations",
+                  "urdf"
+                ]
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RCIK",
+              "description": "cheulkang/RCIK",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 469536741,
+                "language": "C++",
+                "license": null,
+                "last_commit": "2024-07-14T02:08:43Z",
+                "open_issues": 1,
+                "owner": "cheulkang",
+                "repo": "RCIK",
+                "stars": 9,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "KINEMATICS"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "ssik",
+              "description": "personalrobotics/ssik",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Analytical inverse kinematics for 6R and 7R revolute arms. Returns every IK branch at machine-precision FK closure. Ships per-arm build artifacts; covers non-Pieper 6R and non-SRS 7R geometries.",
+                "homepage": null,
+                "id": 1215108786,
+                "language": "Python",
+                "license": "BSD-3-Clause",
+                "last_commit": "2026-11-16T04:51:01Z",
+                "open_issues": 64,
+                "owner": "personalrobotics",
+                "repo": "ssik",
+                "stars": 201,
+                "topics": []
+              },
+              "first_seen": "2026-11-09T19:09:45.183Z"
+            },
+            {
+              "node_type": "item",
+              "title": "EAIK",
+              "description": "OstermD/EAIK",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "EAIK: A Toolbox for Efficient Analytical Inverse Kinematics by Subproblem Decomposition",
+                "homepage": "https://ostermd.github.io/EAIK/",
+                "id": 784295894,
+                "language": "C++",
+                "license": "BSD-3-Clause",
+                "last_commit": "2026-06-16T10:10:38Z",
+                "open_issues": 12,
+                "owner": "OstermD",
+                "repo": "EAIK",
+                "stars": 179,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "FABRICS",
+              "description": "NVlabs/FABRICS",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "FABRICS",
+                "homepage": null,
+                "id": 988020640,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2025-09-09T21:14:15Z",
+                "open_issues": 28,
+                "owner": "NVlabs",
+                "repo": "FABRICS",
+                "stars": 97,
+                "topics": [
+                  "nvidia-warp"
+                ]
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
               "title": "GeoFIK",
               "description": "PabloLopezCustodio/GeoFIK",
               "children": [],
@@ -7019,7 +7394,7 @@
                     "open_issues": 3,
                     "owner": "rpiRobotics",
                     "repo": "ik-geo",
-                    "stars": 235,
+                    "stars": 236,
                     "topics": []
                   },
                   "first_seen": "2026-11-09T19:09:45.183Z"
@@ -7085,68 +7460,11 @@
                 ]
               },
               "first_seen": "2026-11-09T19:09:45.183Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ManipulaPy",
-              "description": "boelnasr/ManipulaPy",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "ManipulaPy is a modular, GPU-accelerated Python package for robotic manipulator simulation, planning, control, and perception. It supports kinematics, dynamics, path planning, control strategies, PyBullet simulation, and even 3D vision with stereo processing and YOLO-based obstacle detection.",
-                "homepage": "https://manipulapy.readthedocs.io/",
-                "id": 726970423,
-                "language": "Python",
-                "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T14:55:55Z",
-                "open_issues": 12,
-                "owner": "boelnasr",
-                "repo": "ManipulaPy",
-                "stars": 24,
-                "topics": [
-                  "computer-vision",
-                  "cuda",
-                  "inverse-kinematics",
-                  "kinematics",
-                  "manipulator-robotics",
-                  "motion-planning",
-                  "pybullet",
-                  "robotics-control",
-                  "robotics-kinematics",
-                  "robotics-libraries",
-                  "robotics-simulation",
-                  "robotics-toolbox",
-                  "simulations",
-                  "urdf"
-                ]
-              },
-              "first_seen": "2026-08-28T20:25:12.124Z"
-            },
-            {
-              "node_type": "item",
-              "title": "RCIK",
-              "description": "cheulkang/RCIK",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 469536741,
-                "language": "C++",
-                "license": null,
-                "last_commit": "2024-07-14T02:08:43Z",
-                "open_issues": 1,
-                "owner": "cheulkang",
-                "repo": "RCIK",
-                "stars": 9,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T20:25:12.124Z"
             }
           ],
           "description": null,
           "node_type": "group",
-          "title": "KINEMATICS"
+          "title": "Kinematics: Analytic IK"
         },
         {
           "children": [
@@ -7233,11 +7551,11 @@
                 "id": 712225112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T16:25:35Z",
-                "open_issues": 168,
+                "last_commit": "2026-12-03T09:25:33Z",
+                "open_issues": 167,
                 "owner": "Genesis-Embodied-AI",
                 "repo": "genesis-world",
-                "stars": 30344,
+                "stars": 30350,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -7259,11 +7577,11 @@
                     "id": 400501136,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-02T00:50:30Z",
-                    "open_issues": 457,
+                    "last_commit": "2026-12-03T10:37:03Z",
+                    "open_issues": 469,
                     "owner": "google-deepmind",
                     "repo": "mujoco",
-                    "stars": 18652,
+                    "stars": 18685,
                     "topics": [
                       "mujoco",
                       "physics",
@@ -7284,7 +7602,7 @@
                     "id": 1005209145,
                     "language": null,
                     "license": "CC0-1.0",
-                    "last_commit": "2026-12-01T08:42:31Z",
+                    "last_commit": "2026-12-03T08:40:50Z",
                     "open_issues": 0,
                     "owner": "Tadinu",
                     "repo": "awesome_mujoco",
@@ -7310,11 +7628,11 @@
                 "id": 400501136,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T00:50:30Z",
-                "open_issues": 457,
+                "last_commit": "2026-12-03T10:37:03Z",
+                "open_issues": 469,
                 "owner": "google-deepmind",
                 "repo": "mujoco",
-                "stars": 18652,
+                "stars": 18685,
                 "topics": [
                   "mujoco",
                   "physics",
@@ -7344,7 +7662,7 @@
                     "open_issues": 78,
                     "owner": "google-research",
                     "repo": "kubric",
-                    "stars": 2866,
+                    "stars": 2864,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -7358,10 +7676,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-09T21:51:41Z",
-                "open_issues": 444,
+                "open_issues": 445,
                 "owner": "bulletphysics",
                 "repo": "bullet3",
-                "stars": 14932,
+                "stars": 14935,
                 "topics": [
                   "computer-animation",
                   "game-development",
@@ -7397,7 +7715,7 @@
                     "open_issues": 12,
                     "owner": "Autodesk",
                     "repo": "XLB",
-                    "stars": 525,
+                    "stars": 524,
                     "topics": [
                       "jax",
                       "nvidia-warp"
@@ -7417,7 +7735,7 @@
                     "id": 813181415,
                     "language": "Python",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-09-27T04:36:03Z",
+                    "last_commit": "2026-12-03T08:13:05Z",
                     "open_issues": 0,
                     "owner": "guoriyue",
                     "repo": "3dgs-warp-scratch",
@@ -7598,6 +7916,27 @@
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "lodos",
+                  "description": "martius-lab/lodos",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": null,
+                    "homepage": null,
+                    "id": 1447615103,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-19T15:47:09Z",
+                    "open_issues": 1,
+                    "owner": "martius-lab",
+                    "repo": "lodos",
+                    "stars": 5,
+                    "topics": []
+                  },
+                  "first_seen": "2026-12-03T10:40:12.147Z"
                 }
               ],
               "repo_info": {
@@ -7607,11 +7946,11 @@
                 "id": 471527576,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T00:32:14Z",
-                "open_issues": 544,
+                "last_commit": "2026-12-03T07:12:04Z",
+                "open_issues": 553,
                 "owner": "NVIDIA",
                 "repo": "warp",
-                "stars": 7386,
+                "stars": 7393,
                 "topics": [
                   "cuda",
                   "differentiable-programming",
@@ -7627,7 +7966,7 @@
             {
               "node_type": "item",
               "title": "newton",
-              "description": "Conceptual background GTC26",
+              "description": "NVIDIA-Newton Conceptual background GTC26",
               "children": [
                 {
                   "node_type": "item",
@@ -7641,11 +7980,11 @@
                     "id": 970467647,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-02T05:37:14Z",
-                    "open_issues": 526,
+                    "last_commit": "2026-12-03T10:10:25Z",
+                    "open_issues": 509,
                     "owner": "newton-physics",
                     "repo": "newton",
-                    "stars": 6028,
+                    "stars": 6039,
                     "topics": [
                       "newton-physics",
                       "nvidia-warp",
@@ -7693,7 +8032,7 @@
                     "open_issues": 9,
                     "owner": "NVlabs",
                     "repo": "DiffRL",
-                    "stars": 383,
+                    "stars": 384,
                     "topics": [
                       "differentiable-simulation",
                       "reinforcement-learning",
@@ -7739,7 +8078,7 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-20T16:50:43Z",
-                    "open_issues": 15,
+                    "open_issues": 16,
                     "owner": "newton-physics",
                     "repo": "mujoco-usd-converter",
                     "stars": 82,
@@ -7766,7 +8105,7 @@
                     "language": null,
                     "license": "Apache-2.0",
                     "last_commit": "2026-12-01T23:12:44Z",
-                    "open_issues": 6,
+                    "open_issues": 7,
                     "owner": "newton-physics",
                     "repo": "newton-assets",
                     "stars": 62,
@@ -7826,11 +8165,11 @@
                 "id": 970467647,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:37:14Z",
-                "open_issues": 526,
+                "last_commit": "2026-12-03T10:10:25Z",
+                "open_issues": 509,
                 "owner": "newton-physics",
                 "repo": "newton",
-                "stars": 6028,
+                "stars": 6039,
                 "topics": [
                   "newton-physics",
                   "nvidia-warp",
@@ -7975,10 +8314,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-16T17:45:37Z",
-                "open_issues": 116,
+                "open_issues": 117,
                 "owner": "isaac-sim",
                 "repo": "IsaacSim",
-                "stars": 4571,
+                "stars": 4575,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8004,7 +8343,7 @@
                     "open_issues": 39,
                     "owner": "duburcqa",
                     "repo": "jiminy",
-                    "stars": 301,
+                    "stars": 302,
                     "topics": [
                       "c-plus-plus",
                       "machine-learning",
@@ -8057,10 +8396,10 @@
                 "language": "C++",
                 "license": "BSD-2-Clause",
                 "last_commit": "2026-12-01T05:01:11Z",
-                "open_issues": 107,
+                "open_issues": 108,
                 "owner": "stack-of-tasks",
                 "repo": "pinocchio",
-                "stars": 3896,
+                "stars": 3900,
                 "topics": [
                   "analytical-derivatives",
                   "automatic-differentiation",
@@ -8104,7 +8443,7 @@
                     "open_issues": 34,
                     "owner": "simpler-env",
                     "repo": "SimplerEnv",
-                    "stars": 1191,
+                    "stars": 1192,
                     "topics": [
                       "computer-vision",
                       "embodied-ai",
@@ -8195,10 +8534,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-04T16:38:18Z",
-                "open_issues": 175,
+                "open_issues": 177,
                 "owner": "mani-skill",
                 "repo": "ManiSkill",
-                "stars": 3565,
+                "stars": 3567,
                 "topics": [
                   "embodied-ai",
                   "reinforcement-learning",
@@ -8231,7 +8570,7 @@
                     "open_issues": 0,
                     "owner": "gbionics",
                     "repo": "jaxsim",
-                    "stars": 208,
+                    "stars": 209,
                     "topics": [
                       "aba",
                       "ad",
@@ -8295,38 +8634,12 @@
                 "open_issues": 76,
                 "owner": "RoboTwin-Platform",
                 "repo": "RoboTwin",
-                "stars": 3092,
+                "stars": 3094,
                 "topics": [
                   "benchmark",
                   "data-generator",
                   "embodied-ai",
                   "robotics"
-                ]
-              },
-              "first_seen": "2026-08-28T20:25:12.124Z"
-            },
-            {
-              "node_type": "item",
-              "title": "RoboVerse",
-              "description": "RoboVerseOrg/RoboVerse",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning",
-                "homepage": "https://roboverse.wiki/",
-                "id": 960200422,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-12-01T13:00:37Z",
-                "open_issues": 74,
-                "owner": "RoboVerseOrg",
-                "repo": "RoboVerse",
-                "stars": 1884,
-                "topics": [
-                  "imitation-learning",
-                  "reinforcement-learning",
-                  "robotics",
-                  "simulation"
                 ]
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8347,8 +8660,34 @@
                 "open_issues": 76,
                 "owner": "AgibotTech",
                 "repo": "genie_sim",
-                "stars": 1880,
+                "stars": 1891,
                 "topics": []
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RoboVerse",
+              "description": "RoboVerseOrg/RoboVerse",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "RoboVerse: Towards a Unified Platform, Dataset and Benchmark for Scalable and Generalizable Robot Learning",
+                "homepage": "https://roboverse.wiki/",
+                "id": 960200422,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-01T13:00:37Z",
+                "open_issues": 74,
+                "owner": "RoboVerseOrg",
+                "repo": "RoboVerse",
+                "stars": 1886,
+                "topics": [
+                  "imitation-learning",
+                  "reinforcement-learning",
+                  "robotics",
+                  "simulation"
+                ]
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
             },
@@ -8391,11 +8730,11 @@
                     "id": 809428322,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-02T01:27:19Z",
-                    "open_issues": 20,
+                    "last_commit": "2026-12-03T06:41:38Z",
+                    "open_issues": 19,
                     "owner": "spiriMirror",
                     "repo": "libuipc",
-                    "stars": 370,
+                    "stars": 371,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8539,11 +8878,11 @@
                 "id": 1082733610,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:50:33Z",
-                "open_issues": 82,
+                "last_commit": "2026-12-03T09:53:05Z",
+                "open_issues": 75,
                 "owner": "DexForce",
                 "repo": "EmbodiChain",
-                "stars": 243,
+                "stars": 244,
                 "topics": [
                   "agents",
                   "data-generation",
@@ -8728,7 +9067,7 @@
                 "open_issues": 199,
                 "owner": "princeton-vl",
                 "repo": "infinigen",
-                "stars": 7502,
+                "stars": 7509,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8749,7 +9088,7 @@
                 "open_issues": 8,
                 "owner": "HorizonRobotics",
                 "repo": "EmbodiedGen",
-                "stars": 733,
+                "stars": 735,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8770,7 +9109,7 @@
                 "open_issues": 7,
                 "owner": "nepfaff",
                 "repo": "scenesmith",
-                "stars": 662,
+                "stars": 661,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8791,7 +9130,7 @@
                 "open_issues": 16,
                 "owner": "NVlabs",
                 "repo": "RoboLab",
-                "stars": 653,
+                "stars": 655,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8812,7 +9151,7 @@
                 "open_issues": 5,
                 "owner": "NVlabs",
                 "repo": "sage",
-                "stars": 450,
+                "stars": 451,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -8931,7 +9270,7 @@
                 "open_issues": 3,
                 "owner": "nepfaff",
                 "repo": "steerable-scene-generation",
-                "stars": 89,
+                "stars": 90,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -9045,10 +9384,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T06:19:23Z",
-                    "open_issues": 17,
+                    "open_issues": 18,
                     "owner": "allenai",
                     "repo": "molmospaces",
-                    "stars": 536,
+                    "stars": 539,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -9099,7 +9438,7 @@
                 "open_issues": 6,
                 "owner": "rai-opensource",
                 "repo": "embodied_gaussians",
-                "stars": 235,
+                "stars": 236,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -9465,7 +9804,7 @@
                     "open_issues": 9,
                     "owner": "univtac",
                     "repo": "UniVTAC",
-                    "stars": 201,
+                    "stars": 202,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -9478,7 +9817,7 @@
                 "id": 1010563574,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-12-02T02:02:20Z",
+                "last_commit": "2026-12-02T17:23:13Z",
                 "open_issues": 15,
                 "owner": "DH-Ng",
                 "repo": "TacEx",
@@ -9860,11 +10199,11 @@
                 "id": 712225112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T16:25:35Z",
-                "open_issues": 168,
+                "last_commit": "2026-12-03T09:25:33Z",
+                "open_issues": 167,
                 "owner": "Genesis-Embodied-AI",
                 "repo": "genesis-world",
-                "stars": 30344,
+                "stars": 30350,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -9890,7 +10229,7 @@
                     "open_issues": 0,
                     "owner": "robosimstudio",
                     "repo": "robosimstudio",
-                    "stars": 738,
+                    "stars": 744,
                     "topics": [
                       "agent",
                       "inverse-physics",
@@ -9901,6 +10240,48 @@
                     ]
                   },
                   "first_seen": "2026-11-09T19:09:45.183Z"
+                },
+                {
+                  "node_type": "item",
+                  "title": "alloy",
+                  "description": "argonrobotics-ai/alloy",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Alloy: a multi-material, parallel physics engine for robot learning, built on Newton, MuJoCo Warp and Warp. Rigid robots, cloth, liquids and soft bodies in one scene, in parallel worlds on a GPU (thousands for free rigid bodies, up to 4,096 for a robot arm), or on a CPU. Python 3.11 or 3.12.",
+                    "homepage": "https://alloy.argonrobotics.ai",
+                    "id": 1454460819,
+                    "language": "Python",
+                    "license": "Apache-2.0",
+                    "last_commit": "2026-11-27T02:16:23Z",
+                    "open_issues": 0,
+                    "owner": "argonrobotics-ai",
+                    "repo": "alloy",
+                    "stars": 94,
+                    "topics": [
+                      "ai-agents",
+                      "cloth-simulation",
+                      "fluid-simulation",
+                      "gpu",
+                      "gymnasium",
+                      "imitation-learning",
+                      "mujoco",
+                      "mujoco-warp",
+                      "newton-physics",
+                      "physics-engine",
+                      "physics-simulation",
+                      "python",
+                      "reinforcement-learning",
+                      "robot-learning",
+                      "robot-simulation",
+                      "robotics",
+                      "sim-to-real",
+                      "simulation",
+                      "soft-body",
+                      "warp"
+                    ]
+                  },
+                  "first_seen": "2026-12-03T10:40:12.147Z"
                 }
               ],
               "repo_info": {
@@ -9910,11 +10291,11 @@
                 "id": 970467647,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:37:14Z",
-                "open_issues": 526,
+                "last_commit": "2026-12-03T10:10:25Z",
+                "open_issues": 509,
                 "owner": "newton-physics",
                 "repo": "newton",
-                "stars": 6028,
+                "stars": 6039,
                 "topics": [
                   "newton-physics",
                   "nvidia-warp",
@@ -9945,7 +10326,7 @@
                     "open_issues": 19,
                     "owner": "NVIDIAGameWorks",
                     "repo": "kaolin",
-                    "stars": 5204,
+                    "stars": 5205,
                     "topics": [
                       "3d-deep-learning",
                       "artificial-intelligence",
@@ -9980,7 +10361,7 @@
                     "open_issues": 19,
                     "owner": "NVIDIAGameWorks",
                     "repo": "kaolin",
-                    "stars": 5204,
+                    "stars": 5205,
                     "topics": [
                       "3d-deep-learning",
                       "artificial-intelligence",
@@ -10032,7 +10413,7 @@
                 "open_issues": 19,
                 "owner": "NVIDIAGameWorks",
                 "repo": "kaolin",
-                "stars": 5204,
+                "stars": 5205,
                 "topics": [
                   "3d-deep-learning",
                   "artificial-intelligence",
@@ -10089,7 +10470,7 @@
                 "open_issues": 144,
                 "owner": "NVIDIA-Omniverse",
                 "repo": "PhysX",
-                "stars": 4873,
+                "stars": 4875,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -10132,7 +10513,7 @@
                 "open_issues": 106,
                 "owner": "st-tech",
                 "repo": "ppf-contact-solver",
-                "stars": 4631,
+                "stars": 4633,
                 "topics": [
                   "cloth",
                   "collision",
@@ -10164,7 +10545,7 @@
                     "open_issues": 3,
                     "owner": "wayrise",
                     "repo": "DexGarmentLab",
-                    "stars": 170,
+                    "stars": 171,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -10185,7 +10566,7 @@
                     "open_issues": 1,
                     "owner": "lehome-official",
                     "repo": "lehome",
-                    "stars": 55,
+                    "stars": 56,
                     "topics": []
                   },
                   "first_seen": "2026-11-09T19:09:45.183Z"
@@ -10224,10 +10605,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-16T17:45:37Z",
-                "open_issues": 116,
+                "open_issues": 117,
                 "owner": "isaac-sim",
                 "repo": "IsaacSim",
-                "stars": 4571,
+                "stars": 4575,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -10248,7 +10629,7 @@
                 "open_issues": 60,
                 "owner": "doyubkim",
                 "repo": "fluid-engine-dev",
-                "stars": 2112,
+                "stars": 2111,
                 "topics": [
                   "animation",
                   "c-plus-plus",
@@ -10397,11 +10778,11 @@
                 "id": 60089478,
                 "language": "C++",
                 "license": "LGPL-2.1",
-                "last_commit": "2026-12-01T23:39:38Z",
-                "open_issues": 458,
+                "last_commit": "2026-12-03T08:38:51Z",
+                "open_issues": 456,
                 "owner": "sofa-framework",
                 "repo": "sofa",
-                "stars": 1310,
+                "stars": 1311,
                 "topics": [
                   "cpp",
                   "engine",
@@ -10475,7 +10856,7 @@
                 "open_issues": 96,
                 "owner": "NVIDIAGameWorks",
                 "repo": "FleX",
-                "stars": 819,
+                "stars": 820,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -10519,11 +10900,11 @@
                     "id": 809428322,
                     "language": "C++",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-12-02T01:27:19Z",
-                    "open_issues": 20,
+                    "last_commit": "2026-12-03T06:41:38Z",
+                    "open_issues": 19,
                     "owner": "spiriMirror",
                     "repo": "libuipc",
-                    "stars": 370,
+                    "stars": 371,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -10600,7 +10981,7 @@
                 "open_issues": 5,
                 "owner": "zhouxian",
                 "repo": "FluidLab",
-                "stars": 261,
+                "stars": 262,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -10897,7 +11278,7 @@
                     "id": 1004491404,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-10-12T23:52:02Z",
+                    "last_commit": "2026-12-02T22:55:38Z",
                     "open_issues": 22,
                     "owner": "google-deepmind",
                     "repo": "gemini-robotics-sdk",
@@ -10917,11 +11298,11 @@
                 "id": 771670025,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T09:45:28Z",
+                "last_commit": "2026-12-03T06:02:07Z",
                 "open_issues": 20,
                 "owner": "google-gemini",
                 "repo": "cookbook",
-                "stars": 18097,
+                "stars": 18111,
                 "topics": [
                   "gemini",
                   "gemini-api"
@@ -10990,10 +11371,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-17T22:53:19Z",
-                    "open_issues": 343,
+                    "open_issues": 346,
                     "owner": "NVIDIA",
                     "repo": "Isaac-GR00T",
-                    "stars": 8435,
+                    "stars": 8437,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11010,8 +11391,8 @@
                     "id": 1243757086,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-12-02T03:29:38Z",
-                    "open_issues": 69,
+                    "last_commit": "2026-12-03T10:11:54Z",
+                    "open_issues": 58,
                     "owner": "NVIDIA",
                     "repo": "cosmos-framework",
                     "stars": 682,
@@ -11027,11 +11408,11 @@
                 "id": 910176789,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T05:34:39Z",
-                "open_issues": 15,
+                "last_commit": "2026-12-03T06:10:59Z",
+                "open_issues": 16,
                 "owner": "NVIDIA",
                 "repo": "cosmos",
-                "stars": 12516,
+                "stars": 12528,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11057,7 +11438,7 @@
                     "open_issues": 1,
                     "owner": "leggedrobotics",
                     "repo": "robotic_world_model",
-                    "stars": 745,
+                    "stars": 746,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11096,11 +11477,11 @@
                     "id": 1038557701,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-12-02T06:09:13Z",
-                    "open_issues": 214,
+                    "last_commit": "2026-12-03T10:29:48Z",
+                    "open_issues": 211,
                     "owner": "isaac-sim",
                     "repo": "IsaacLab-Arena",
-                    "stars": 677,
+                    "stars": 679,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11121,7 +11502,7 @@
                     "open_issues": 16,
                     "owner": "NVlabs",
                     "repo": "RoboLab",
-                    "stars": 653,
+                    "stars": 655,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11147,7 +11528,7 @@
                         "open_issues": 57,
                         "owner": "unitreerobotics",
                         "repo": "unitree_rl_lab",
-                        "stars": 1482,
+                        "stars": 1483,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11160,11 +11541,11 @@
                     "id": 1007431730,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-16T02:18:32Z",
+                    "last_commit": "2026-12-03T02:46:23Z",
                     "open_issues": 29,
                     "owner": "unitreerobotics",
                     "repo": "unitree_sim_isaaclab",
-                    "stars": 581,
+                    "stars": 582,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11280,7 +11661,7 @@
                         "open_issues": 17,
                         "owner": "LightwheelAI",
                         "repo": "leisaac",
-                        "stars": 761,
+                        "stars": 762,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11347,7 +11728,7 @@
                         "open_issues": 10,
                         "owner": "LightwheelAI",
                         "repo": "LW-BenchHub",
-                        "stars": 210,
+                        "stars": 211,
                         "topics": []
                       },
                       "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11407,11 +11788,11 @@
                 "id": 567038244,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T00:07:20Z",
+                "last_commit": "2026-12-03T08:47:38Z",
                 "open_issues": 427,
                 "owner": "isaac-sim",
                 "repo": "IsaacLab",
-                "stars": 8771,
+                "stars": 8784,
                 "topics": [
                   "isaac-sim",
                   "omniverse-kit-extension",
@@ -11459,7 +11840,7 @@
                 "open_issues": 148,
                 "owner": "google-deepmind",
                 "repo": "dm_control",
-                "stars": 4735,
+                "stars": 4736,
                 "topics": [
                   "artificial-intelligence",
                   "deep-learning",
@@ -11493,7 +11874,7 @@
                     "open_issues": 63,
                     "owner": "unitreerobotics",
                     "repo": "unitree_rl_gym",
-                    "stars": 3691,
+                    "stars": 3692,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11605,10 +11986,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-29T11:27:37Z",
-                    "open_issues": 74,
+                    "open_issues": 75,
                     "owner": "mujocolab",
                     "repo": "mjlab",
-                    "stars": 3491,
+                    "stars": 3497,
                     "topics": [
                       "isaaclab",
                       "mujoco",
@@ -11652,7 +12033,7 @@
                 "open_issues": 88,
                 "owner": "google-deepmind",
                 "repo": "mujoco_playground",
-                "stars": 2360,
+                "stars": 2361,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11721,7 +12102,7 @@
                 "open_issues": 37,
                 "owner": "ARISE-Initiative",
                 "repo": "robomimic",
-                "stars": 1614,
+                "stars": 1616,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -11738,11 +12119,11 @@
                 "id": 1340189836,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T04:37:35Z",
+                "last_commit": "2026-12-03T10:38:49Z",
                 "open_issues": 5,
                 "owner": "facebookresearch",
                 "repo": "project_superdex",
-                "stars": 862,
+                "stars": 865,
                 "topics": []
               },
               "first_seen": "2026-10-11T15:05:19.866Z"
@@ -11763,7 +12144,7 @@
                 "open_issues": 0,
                 "owner": "robosimstudio",
                 "repo": "robosimstudio",
-                "stars": 738,
+                "stars": 744,
                 "topics": [
                   "agent",
                   "inverse-physics",
@@ -11824,7 +12205,7 @@
                 "open_issues": 9,
                 "owner": "isri-aist",
                 "repo": "RoboManipBaselines",
-                "stars": 410,
+                "stars": 411,
                 "topics": [
                   "imitation-learning",
                   "robot-learning",
@@ -12073,7 +12454,7 @@
                     "open_issues": 282,
                     "owner": "allenai",
                     "repo": "ai2thor",
-                    "stars": 1834,
+                    "stars": 1836,
                     "topics": [
                       "artificial-intelligence",
                       "computer-vision",
@@ -12097,10 +12478,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-26T06:19:23Z",
-                    "open_issues": 17,
+                    "open_issues": 18,
                     "owner": "allenai",
                     "repo": "molmospaces",
-                    "stars": 536,
+                    "stars": 539,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -12513,7 +12894,7 @@
                 "open_issues": 0,
                 "owner": "irmakguzey",
                 "repo": "tactile-dexterity",
-                "stars": 73,
+                "stars": 74,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -12817,7 +13198,7 @@
                     "open_issues": 4,
                     "owner": "tylerlum",
                     "repo": "simtoolreal",
-                    "stars": 445,
+                    "stars": 446,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -12880,7 +13261,7 @@
                     "open_issues": 0,
                     "owner": "PKU-Alignment",
                     "repo": "ReDMan",
-                    "stars": 30,
+                    "stars": 31,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -12959,7 +13340,7 @@
                 "open_issues": 12,
                 "owner": "facebookresearch",
                 "repo": "spider",
-                "stars": 614,
+                "stars": 615,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -13096,7 +13477,7 @@
                 "open_issues": 7,
                 "owner": "tylerlum",
                 "repo": "human2sim2robot",
-                "stars": 161,
+                "stars": 162,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -13293,7 +13674,7 @@
                 "open_issues": 4,
                 "owner": "tylerlum",
                 "repo": "simtoolreal",
-                "stars": 445,
+                "stars": 446,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -13385,7 +13766,7 @@
                 "open_issues": 3,
                 "owner": "Meowuu7",
                 "repo": "DexTrack",
-                "stars": 140,
+                "stars": 141,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -13470,7 +13851,7 @@
                 "open_issues": 0,
                 "owner": "irmakguzey",
                 "repo": "tactile-dexterity",
-                "stars": 73,
+                "stars": 74,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -13700,6 +14081,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "HSBC-Robust-Learning",
+              "description": "asu-iris/HSBC-Robust-Learning",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Published Version of HSBC",
+                "homepage": null,
+                "id": 990260738,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2025-06-02T18:00:52Z",
+                "open_issues": 0,
+                "owner": "asu-iris",
+                "repo": "HSBC-Robust-Learning",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
             }
           ],
           "description": "Please also reference Training-free In-hand Manipulation",
@@ -13831,11 +14233,11 @@
                 "id": 151619717,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T23:25:38Z",
+                "last_commit": "2026-12-03T05:39:28Z",
                 "open_issues": 2026,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39627,
+                "stars": 39634,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -13886,7 +14288,7 @@
                     "open_issues": 2,
                     "owner": "LogSSim",
                     "repo": "MP1",
-                    "stars": 79,
+                    "stars": 81,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -13945,7 +14347,7 @@
                 "open_issues": 114,
                 "owner": "real-stanford",
                 "repo": "diffusion_policy",
-                "stars": 4752,
+                "stars": 4755,
                 "topics": [
                   "robotics"
                 ]
@@ -14010,7 +14412,7 @@
                 "open_issues": 88,
                 "owner": "google-deepmind",
                 "repo": "mujoco_playground",
-                "stars": 2360,
+                "stars": 2361,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -14052,7 +14454,7 @@
                 "open_issues": 0,
                 "owner": "linchangyi1",
                 "repo": "Awesome-Touch",
-                "stars": 801,
+                "stars": 802,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -14095,7 +14497,7 @@
                 "open_issues": 15,
                 "owner": "google-research",
                 "repo": "ravens",
-                "stars": 628,
+                "stars": 627,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -14480,7 +14882,7 @@
                 "open_issues": 2,
                 "owner": "cfeng16",
                 "repo": "UniTouch",
-                "stars": 94,
+                "stars": 95,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -14565,7 +14967,7 @@
                 "open_issues": 0,
                 "owner": "irmakguzey",
                 "repo": "tactile-dexterity",
-                "stars": 73,
+                "stars": 74,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15105,7 +15507,7 @@
                     "open_issues": 4,
                     "owner": "facebookresearch",
                     "repo": "neuralfeels",
-                    "stars": 165,
+                    "stars": 166,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15268,11 +15670,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T03:35:00Z",
-                "open_issues": 1055,
+                "last_commit": "2026-12-03T03:35:30Z",
+                "open_issues": 1048,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29199,
+                "stars": 29221,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15316,10 +15718,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-24T16:27:13Z",
-                "open_issues": 386,
+                "open_issues": 389,
                 "owner": "Physical-Intelligence",
                 "repo": "openpi",
-                "stars": 14821,
+                "stars": 14835,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15340,7 +15742,7 @@
                 "open_issues": 40,
                 "owner": "dreamzero0",
                 "repo": "dreamzero",
-                "stars": 2793,
+                "stars": 2800,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15361,7 +15763,7 @@
                 "open_issues": 98,
                 "owner": "octo-models",
                 "repo": "octo",
-                "stars": 1861,
+                "stars": 1862,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15382,7 +15784,7 @@
                 "open_issues": 5,
                 "owner": "FlagOpen",
                 "repo": "RoboBrain2.5",
-                "stars": 1156,
+                "stars": 1157,
                 "topics": [
                   "embodied-ai",
                   "multimodel-large-language-model"
@@ -15495,7 +15897,7 @@
                 "open_issues": 9,
                 "owner": "alibaba-damo-academy",
                 "repo": "RynnBrain",
-                "stars": 912,
+                "stars": 913,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15516,7 +15918,7 @@
                 "open_issues": 14,
                 "owner": "vimalabs",
                 "repo": "VIMA",
-                "stars": 857,
+                "stars": 859,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -15674,7 +16076,7 @@
                 "open_issues": 39,
                 "owner": "google-research",
                 "repo": "language-table",
-                "stars": 368,
+                "stars": 367,
                 "topics": [
                   "robotics",
                   "robotics-simulation"
@@ -15698,7 +16100,7 @@
                 "open_issues": 9,
                 "owner": "kyegomez",
                 "repo": "PALM-E",
-                "stars": 340,
+                "stars": 339,
                 "topics": [
                   "artificial-intelligence",
                   "artificial-neural-networks",
@@ -15957,7 +16359,7 @@
                 "open_issues": 11,
                 "owner": "autobio-bench",
                 "repo": "AutoBio",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -16293,10 +16695,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T22:53:19Z",
-                "open_issues": 343,
+                "open_issues": 346,
                 "owner": "NVIDIA",
                 "repo": "Isaac-GR00T",
-                "stars": 8435,
+                "stars": 8437,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -16317,7 +16719,7 @@
                 "open_issues": 76,
                 "owner": "RoboTwin-Platform",
                 "repo": "RoboTwin",
-                "stars": 3092,
+                "stars": 3094,
                 "topics": [
                   "benchmark",
                   "data-generator",
@@ -16431,11 +16833,11 @@
                     "id": 1007431730,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-16T02:18:32Z",
+                    "last_commit": "2026-12-03T02:46:23Z",
                     "open_issues": 29,
                     "owner": "unitreerobotics",
                     "repo": "unitree_sim_isaaclab",
-                    "stars": 581,
+                    "stars": 582,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:25:12.124Z"
@@ -16490,11 +16892,11 @@
                 "id": 1038557701,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T06:09:13Z",
-                "open_issues": 214,
+                "last_commit": "2026-12-03T10:29:48Z",
+                "open_issues": 211,
                 "owner": "isaac-sim",
                 "repo": "IsaacLab-Arena",
-                "stars": 677,
+                "stars": 679,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -16579,7 +16981,7 @@
                 "open_issues": 0,
                 "owner": "Skylark0924",
                 "repo": "awesome-bimanual-manipulation",
-                "stars": 331,
+                "stars": 330,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -16600,7 +17002,7 @@
                 "open_issues": 7,
                 "owner": "MandiZhao",
                 "repo": "dexmachina",
-                "stars": 285,
+                "stars": 286,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -16905,7 +17307,7 @@
                 "open_issues": 0,
                 "owner": "RobotControlStack",
                 "repo": "duobench",
-                "stars": 27,
+                "stars": 28,
                 "topics": [
                   "benchmark",
                   "bimanual-manipulation",
@@ -17071,7 +17473,7 @@
                 "open_issues": 38,
                 "owner": "tonyzhaozh",
                 "repo": "act",
-                "stars": 2358,
+                "stars": 2357,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -17206,11 +17608,11 @@
                 "id": 567038244,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T00:07:20Z",
+                "last_commit": "2026-12-03T08:47:38Z",
                 "open_issues": 427,
                 "owner": "isaac-sim",
                 "repo": "IsaacLab",
-                "stars": 8771,
+                "stars": 8784,
                 "topics": [
                   "isaac-sim",
                   "omniverse-kit-extension",
@@ -17425,7 +17827,7 @@
                 "open_issues": 76,
                 "owner": "RoboTwin-Platform",
                 "repo": "RoboTwin",
-                "stars": 3092,
+                "stars": 3094,
                 "topics": [
                   "benchmark",
                   "data-generator",
@@ -17451,7 +17853,7 @@
                 "open_issues": 40,
                 "owner": "dreamzero0",
                 "repo": "dreamzero",
-                "stars": 2793,
+                "stars": 2800,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -17494,7 +17896,7 @@
                 "open_issues": 9,
                 "owner": "alibaba-damo-academy",
                 "repo": "RynnBrain",
-                "stars": 912,
+                "stars": 913,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -17515,7 +17917,7 @@
                 "open_issues": 36,
                 "owner": "2toinf",
                 "repo": "X-VLA",
-                "stars": 764,
+                "stars": 765,
                 "topics": [
                   "cloth-folding",
                   "florence-2",
@@ -17641,7 +18043,7 @@
                 "open_issues": 26,
                 "owner": "juruobenruo",
                 "repo": "DexVLA",
-                "stars": 74,
+                "stars": 75,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -17732,7 +18134,7 @@
                 "open_issues": 51,
                 "owner": "MarkFzp",
                 "repo": "act-plus-plus",
-                "stars": 3680,
+                "stars": 3678,
                 "topics": [
                   "imitation-learning",
                   "robotics"
@@ -17778,7 +18180,7 @@
                 "id": 417322802,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-12-01T03:04:01Z",
+                "last_commit": "2026-12-02T10:02:58Z",
                 "open_issues": 1,
                 "owner": "curieuxjy",
                 "repo": "Awesome_Quadrupedal_Robots",
@@ -17900,11 +18302,32 @@
                 "id": 1007431730,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-16T02:18:32Z",
+                "last_commit": "2026-12-03T02:46:23Z",
                 "open_issues": 29,
                 "owner": "unitreerobotics",
                 "repo": "unitree_sim_isaaclab",
-                "stars": 581,
+                "stars": 582,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "molmospaces",
+              "description": "allenai/molmospaces",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An end-to-end open ecosystem for robot learning",
+                "homepage": "https://allenai.github.io/molmospaces/",
+                "id": 1148242307,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-26T06:19:23Z",
+                "open_issues": 18,
+                "owner": "allenai",
+                "repo": "molmospaces",
+                "stars": 539,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -17936,27 +18359,6 @@
                   "optimal-control",
                   "robot"
                 ]
-              },
-              "first_seen": "2026-08-28T20:25:12.124Z"
-            },
-            {
-              "node_type": "item",
-              "title": "molmospaces",
-              "description": "allenai/molmospaces",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "An end-to-end open ecosystem for robot learning",
-                "homepage": "https://allenai.github.io/molmospaces/",
-                "id": 1148242307,
-                "language": "Python",
-                "license": "NOASSERTION",
-                "last_commit": "2026-11-26T06:19:23Z",
-                "open_issues": 17,
-                "owner": "allenai",
-                "repo": "molmospaces",
-                "stars": 536,
-                "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
             },
@@ -18081,7 +18483,7 @@
                 "open_issues": 4,
                 "owner": "yjy0625",
                 "repo": "mobipi",
-                "stars": 141,
+                "stars": 142,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18175,7 +18577,7 @@
                 "open_issues": 2,
                 "owner": "clvrai",
                 "repo": "N2M",
-                "stars": 48,
+                "stars": 49,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18263,10 +18665,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-22T17:08:44Z",
-                "open_issues": 89,
+                "open_issues": 90,
                 "owner": "YanjieZe",
                 "repo": "GMR",
-                "stars": 2855,
+                "stars": 2857,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18312,7 +18714,7 @@
                 "open_issues": 10,
                 "owner": "NVIDIA",
                 "repo": "soma-retargeter",
-                "stars": 765,
+                "stars": 766,
                 "topics": [
                   "character-animation",
                   "humanoid-robots",
@@ -18338,7 +18740,7 @@
                 "open_issues": 12,
                 "owner": "facebookresearch",
                 "repo": "spider",
-                "stars": 614,
+                "stars": 615,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18376,8 +18778,8 @@
                 "id": 1092046207,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:18:49Z",
-                "open_issues": 225,
+                "last_commit": "2026-12-03T07:17:13Z",
+                "open_issues": 231,
                 "owner": "NVIDIA",
                 "repo": "IsaacCapture",
                 "stars": 453,
@@ -18422,7 +18824,7 @@
                 "open_issues": 7,
                 "owner": "MandiZhao",
                 "repo": "dexmachina",
-                "stars": 285,
+                "stars": 286,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18443,7 +18845,7 @@
                 "open_issues": 2,
                 "owner": "OpenDriveLab",
                 "repo": "EgoHumanoid",
-                "stars": 264,
+                "stars": 265,
                 "topics": [
                   "egocentric-data",
                   "embodied-ai",
@@ -18490,7 +18892,7 @@
                 "open_issues": 2,
                 "owner": "xxm19",
                 "repo": "hommi",
-                "stars": 204,
+                "stars": 205,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18627,7 +19029,7 @@
                 "open_issues": 7,
                 "owner": "TianxingChen",
                 "repo": "Embodied-AI-Guide",
-                "stars": 17105,
+                "stars": 17125,
                 "topics": [
                   "embodied",
                   "embodied-ai",
@@ -18656,7 +19058,7 @@
                 "open_issues": 15,
                 "owner": "GT-RIPL",
                 "repo": "Awesome-LLM-Robotics",
-                "stars": 4507,
+                "stars": 4506,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18677,7 +19079,7 @@
                 "open_issues": 19,
                 "owner": "jonyzhang2023",
                 "repo": "awesome-embodied-vla-va-vln",
-                "stars": 3638,
+                "stars": 3640,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18761,7 +19163,7 @@
                 "open_issues": 0,
                 "owner": "yueen-ma",
                 "repo": "Awesome-VLA",
-                "stars": 704,
+                "stars": 706,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -18800,7 +19202,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-08-27T00:55:23Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "iLearn-Lab",
                 "repo": "Awesome-VLM-based-VLA-for-Robotic-Manipulation",
                 "stars": 482,
@@ -18887,7 +19289,7 @@
                 "open_issues": 1,
                 "owner": "AoqunJin",
                 "repo": "Awesome-VLA-Post-Training",
-                "stars": 265,
+                "stars": 266,
                 "topics": [
                   "embodied-agent",
                   "embodied-ai",
@@ -19175,11 +19577,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T03:35:00Z",
-                "open_issues": 1055,
+                "last_commit": "2026-12-03T03:35:30Z",
+                "open_issues": 1048,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29199,
+                "stars": 29221,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -19196,11 +19598,11 @@
                 "id": 707547956,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2025-11-05T23:45:27Z",
-                "open_issues": 58,
+                "last_commit": "2026-12-03T00:33:34Z",
+                "open_issues": 57,
                 "owner": "google-deepmind",
                 "repo": "open_x_embodiment",
-                "stars": 2109,
+                "stars": 2112,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -19221,7 +19623,7 @@
                 "open_issues": 74,
                 "owner": "RoboVerseOrg",
                 "repo": "RoboVerse",
-                "stars": 1884,
+                "stars": 1886,
                 "topics": [
                   "imitation-learning",
                   "reinforcement-learning",
@@ -19247,7 +19649,7 @@
                 "open_issues": 11,
                 "owner": "NVlabs",
                 "repo": "mimicgen",
-                "stars": 677,
+                "stars": 678,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -19769,10 +20171,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-17T22:53:19Z",
-                "open_issues": 343,
+                "open_issues": 346,
                 "owner": "NVIDIA",
                 "repo": "Isaac-GR00T",
-                "stars": 8435,
+                "stars": 8437,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -19819,7 +20221,7 @@
                 "open_issues": 7,
                 "owner": "google-research",
                 "repo": "robopianist",
-                "stars": 738,
+                "stars": 736,
                 "topics": [
                   "bimanual",
                   "dexterous-manipulation",
@@ -19868,7 +20270,7 @@
                 "open_issues": 17,
                 "owner": "NVlabs",
                 "repo": "dexmimicgen",
-                "stars": 304,
+                "stars": 306,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -19906,7 +20308,7 @@
                 "id": 1098060191,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T10:08:53Z",
+                "last_commit": "2026-12-03T06:53:53Z",
                 "open_issues": 9,
                 "owner": "FlagOpen",
                 "repo": "RoboCOIN",
@@ -20114,7 +20516,7 @@
                         "open_issues": 63,
                         "owner": "allenai",
                         "repo": "objaverse-xl",
-                        "stars": 1408,
+                        "stars": 1409,
                         "topics": [
                           "3d",
                           "blender",
@@ -20282,7 +20684,7 @@
                 "open_issues": 3,
                 "owner": "JYChen18",
                 "repo": "BODex",
-                "stars": 156,
+                "stars": 157,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -21127,7 +21529,7 @@
                 "open_issues": 10,
                 "owner": "otaheri",
                 "repo": "GRAB",
-                "stars": 406,
+                "stars": 407,
                 "topics": [
                   "body-object-contact",
                   "contact",
@@ -21495,10 +21897,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-09T01:26:45Z",
-                "open_issues": 3,
+                "open_issues": 4,
                 "owner": "facebookresearch",
                 "repo": "hot3d",
-                "stars": 299,
+                "stars": 300,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -21818,7 +22220,7 @@
                 "open_issues": 109,
                 "owner": "ompl",
                 "repo": "ompl",
-                "stars": 2214,
+                "stars": 2217,
                 "topics": [
                   "motion-planning",
                   "robotics"
@@ -21839,10 +22241,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-21T00:19:20Z",
-                "open_issues": 14,
+                "open_issues": 18,
                 "owner": "NVlabs",
                 "repo": "curobo",
-                "stars": 2060,
+                "stars": 2062,
                 "topics": [
                   "cuda",
                   "inverse-kinematics",
@@ -21871,7 +22273,7 @@
                 "open_issues": 27,
                 "owner": "pantor",
                 "repo": "ruckig",
-                "stars": 1468,
+                "stars": 1470,
                 "topics": [
                   "jerk-constrained",
                   "motion-planning",
@@ -21887,8 +22289,34 @@
             {
               "node_type": "item",
               "title": "roboplan",
-              "description": "open-planning/roboplan",
-              "children": [],
+              "description": "Pinocchio",
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "pyroboplan",
+                  "description": "Pinocchio",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Educational Python library for manipulator motion planning",
+                    "homepage": "https://pyroboplan.readthedocs.io",
+                    "id": 750107020,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-03T02:05:23Z",
+                    "open_issues": 8,
+                    "owner": "sea-bass",
+                    "repo": "pyroboplan",
+                    "stars": 462,
+                    "topics": [
+                      "manipulator",
+                      "planning",
+                      "python"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T20:25:12.124Z"
+                }
+              ],
               "repo_info": {
                 "archived": false,
                 "description": "Modern robot motion planning library based on Pinocchio.",
@@ -21897,7 +22325,7 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-11-24T17:44:14Z",
-                "open_issues": 16,
+                "open_issues": 17,
                 "owner": "open-planning",
                 "repo": "roboplan",
                 "stars": 487,
@@ -21964,7 +22392,7 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-12-01T06:44:30Z",
-                "open_issues": 41,
+                "open_issues": 42,
                 "owner": "tesseract-robotics",
                 "repo": "tesseract",
                 "stars": 408,
@@ -21981,33 +22409,7 @@
               "node_type": "item",
               "title": "frankx",
               "description": "pantor/frankx",
-              "children": [
-                {
-                  "node_type": "item",
-                  "title": "pyroboplan",
-                  "description": "sea-bass/pyroboplan",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": "Educational Python library for manipulator motion planning",
-                    "homepage": "https://pyroboplan.readthedocs.io",
-                    "id": 750107020,
-                    "language": "Python",
-                    "license": "MIT",
-                    "last_commit": "2026-11-03T02:05:23Z",
-                    "open_issues": 8,
-                    "owner": "sea-bass",
-                    "repo": "pyroboplan",
-                    "stars": 462,
-                    "topics": [
-                      "manipulator",
-                      "planning",
-                      "python"
-                    ]
-                  },
-                  "first_seen": "2026-08-28T20:25:12.124Z"
-                }
-              ],
+              "children": [],
               "repo_info": {
                 "archived": false,
                 "description": "High-Level Motion Library for Collaborative Robots",
@@ -22262,7 +22664,7 @@
                 "open_issues": 19,
                 "owner": "KavrakiLab",
                 "repo": "vamp",
-                "stars": 510,
+                "stars": 511,
                 "topics": [
                   "motion-planning",
                   "robotics",
@@ -23044,10 +23446,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-12-01T17:50:27Z",
-                "open_issues": 68,
+                "open_issues": 69,
                 "owner": "petercorke",
                 "repo": "robotics-toolbox-python",
-                "stars": 3606,
+                "stars": 3610,
                 "topics": [
                   "dynamics",
                   "hessian",
@@ -23282,7 +23684,7 @@
                 "open_issues": 19,
                 "owner": "KavrakiLab",
                 "repo": "vamp",
-                "stars": 510,
+                "stars": 511,
                 "topics": [
                   "motion-planning",
                   "robotics",
@@ -23339,7 +23741,7 @@
                     "open_issues": 0,
                     "owner": "cohnt",
                     "repo": "constraint-manifold-charts-ift",
-                    "stars": 16,
+                    "stars": 17,
                     "topics": []
                   },
                   "first_seen": "2026-11-09T19:09:45.183Z"
@@ -23373,7 +23775,7 @@
                 "id": 887941772,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-12-01T06:23:09Z",
+                "last_commit": "2026-12-02T19:58:09Z",
                 "open_issues": 1,
                 "owner": "vhartman",
                 "repo": "multirobot-pathplanning-benchmark",
@@ -23402,6 +23804,27 @@
                 "topics": []
               },
               "first_seen": "2026-11-09T19:09:45.183Z"
+            },
+            {
+              "node_type": "item",
+              "title": "dual-arm",
+              "description": "arc-l/dual-arm",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 942149479,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-11-18T16:42:21Z",
+                "open_issues": 0,
+                "owner": "arc-l",
+                "repo": "dual-arm",
+                "stars": 3,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
             },
             {
               "node_type": "item",
@@ -23495,7 +23918,7 @@
                     "open_issues": 109,
                     "owner": "ompl",
                     "repo": "ompl",
-                    "stars": 2214,
+                    "stars": 2217,
                     "topics": [
                       "motion-planning",
                       "robotics"
@@ -23524,7 +23947,7 @@
                         "open_issues": 0,
                         "owner": "CoMMALab",
                         "repo": "prrax",
-                        "stars": 3,
+                        "stars": 4,
                         "topics": []
                       },
                       "first_seen": "2026-11-09T19:09:45.183Z"
@@ -23562,7 +23985,7 @@
                     "open_issues": 0,
                     "owner": "utiasSTARS",
                     "repo": "geodex",
-                    "stars": 41,
+                    "stars": 42,
                     "topics": []
                   },
                   "first_seen": "2026-11-09T19:09:45.183Z"
@@ -23663,7 +24086,7 @@
                 "open_issues": 19,
                 "owner": "KavrakiLab",
                 "repo": "vamp",
-                "stars": 510,
+                "stars": 511,
                 "topics": [
                   "motion-planning",
                   "robotics",
@@ -23834,6 +24257,30 @@
               "children": [
                 {
                   "node_type": "item",
+                  "title": "roboplan",
+                  "description": "open-planning/roboplan",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Modern robot motion planning library based on Pinocchio.",
+                    "homepage": "https://roboplan.readthedocs.io",
+                    "id": 985412520,
+                    "language": "C++",
+                    "license": "MIT",
+                    "last_commit": "2026-11-24T17:44:14Z",
+                    "open_issues": 17,
+                    "owner": "open-planning",
+                    "repo": "roboplan",
+                    "stars": 487,
+                    "topics": [
+                      "manipulation",
+                      "motion-planning"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T20:25:12.124Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "pyroffi",
                   "description": "CoMMALab/pyroffi",
                   "children": [],
@@ -23988,7 +24435,7 @@
               ],
               "repo_info": {
                 "archived": false,
-                "description": "A Tool for Continuous Reachability Analysis. ",
+                "description": "A Tool for Continuous Reachability Analysis",
                 "homepage": "https://cora.in.tum.de",
                 "id": 139159822,
                 "language": "MATLAB",
@@ -24262,10 +24709,10 @@
                 "language": "C++",
                 "license": "MIT",
                 "last_commit": "2026-12-01T17:50:27Z",
-                "open_issues": 68,
+                "open_issues": 69,
                 "owner": "petercorke",
                 "repo": "robotics-toolbox-python",
-                "stars": 3606,
+                "stars": 3610,
                 "topics": [
                   "dynamics",
                   "hessian",
@@ -24412,7 +24859,7 @@
                 "open_issues": 36,
                 "owner": "2toinf",
                 "repo": "X-VLA",
-                "stars": 764,
+                "stars": 765,
                 "topics": [
                   "cloth-folding",
                   "florence-2",
@@ -24442,7 +24889,7 @@
                 "open_issues": 3,
                 "owner": "wayrise",
                 "repo": "DexGarmentLab",
-                "stars": 170,
+                "stars": 171,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -24488,7 +24935,7 @@
                 "open_issues": 26,
                 "owner": "juruobenruo",
                 "repo": "DexVLA",
-                "stars": 74,
+                "stars": 75,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -24506,7 +24953,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-11-03T13:45:29Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "yuechen0614",
                 "repo": "ET-SEED",
                 "stars": 71,
@@ -24746,7 +25193,7 @@
                     "open_issues": 3,
                     "owner": "clvrai",
                     "repo": "skill-chaining",
-                    "stars": 40,
+                    "stars": 41,
                     "topics": [
                       "furniture-assembly",
                       "reinforcement-learning",
@@ -24881,11 +25328,11 @@
                     "id": 567038244,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-12-02T00:07:20Z",
+                    "last_commit": "2026-12-03T08:47:38Z",
                     "open_issues": 427,
                     "owner": "isaac-sim",
                     "repo": "IsaacLab",
-                    "stars": 8771,
+                    "stars": 8784,
                     "topics": [
                       "isaac-sim",
                       "omniverse-kit-extension",
@@ -25005,7 +25452,7 @@
                 "open_issues": 15,
                 "owner": "google-research",
                 "repo": "ravens",
-                "stars": 628,
+                "stars": 627,
                 "topics": [
                   "artificial-intelligence",
                   "computer-vision",
@@ -25257,7 +25704,7 @@
                 "open_issues": 2,
                 "owner": "kwpoon",
                 "repo": "SDF-Pack",
-                "stars": 12,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -25591,6 +26038,49 @@
             },
             {
               "node_type": "item",
+              "title": "dairlib",
+              "description": "DAIRLab/dairlib",
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "dairlib",
+                  "description": "DAIRLab/dairlib",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": null,
+                    "homepage": null,
+                    "id": 135500367,
+                    "language": "C++",
+                    "license": "MIT",
+                    "last_commit": "2026-11-19T17:37:11Z",
+                    "open_issues": 35,
+                    "owner": "DAIRLab",
+                    "repo": "dairlib",
+                    "stars": 119,
+                    "topics": []
+                  },
+                  "first_seen": "2026-08-28T20:25:12.124Z"
+                }
+              ],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 135500367,
+                "language": "C++",
+                "license": "MIT",
+                "last_commit": "2026-11-19T17:37:11Z",
+                "open_issues": 35,
+                "owner": "DAIRLab",
+                "repo": "dairlib",
+                "stars": 119,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
               "title": "Efficient_goal-oriented_push-grasping_synergy",
               "description": "xukechun/Efficient_goal-oriented_push-grasping_synergy",
               "children": [],
@@ -25612,6 +26102,32 @@
             },
             {
               "node_type": "item",
+              "title": "cito",
+              "description": "aykutonol/cito",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A Contact-Implicit Trajectory Optimization Package",
+                "homepage": null,
+                "id": 156443228,
+                "language": "C++",
+                "license": "BSD-3-Clause",
+                "last_commit": "2023-09-22T22:17:32Z",
+                "open_issues": 1,
+                "owner": "aykutonol",
+                "repo": "cito",
+                "stars": 57,
+                "topics": [
+                  "contact-modeling",
+                  "mujoco",
+                  "snopt",
+                  "trajectory-optimization"
+                ]
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
+            },
+            {
+              "node_type": "item",
               "title": "Self-Supervised-Learning-for-pushing-and-grasping",
               "description": "Kamalnl92/Self-Supervised-Learning-for-pushing-and-grasping",
               "children": [],
@@ -25630,6 +26146,27 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "pmbs",
+              "description": "arc-l/pmbs",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Parallel Monte Carlo Tree Search with Batched Rigid-body Simulations",
+                "homepage": null,
+                "id": 464928997,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2024-08-09T18:00:09Z",
+                "open_issues": 0,
+                "owner": "arc-l",
+                "repo": "pmbs",
+                "stars": 32,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
             },
             {
               "node_type": "item",
@@ -25986,7 +26523,7 @@
                 "open_issues": 10,
                 "owner": "NVlabs",
                 "repo": "GraspGenX",
-                "stars": 327,
+                "stars": 328,
                 "topics": []
               },
               "first_seen": "2026-10-11T15:05:19.866Z"
@@ -26049,7 +26586,7 @@
                 "open_issues": 0,
                 "owner": "iSEE-Laboratory",
                 "repo": "EconomicGrasp",
-                "stars": 121,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -26318,7 +26855,7 @@
                 "open_issues": 2,
                 "owner": "DAG-Diff",
                 "repo": "dual-arm-grasp-diffusion",
-                "stars": 30,
+                "stars": 31,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -26389,10 +26926,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-07-13T12:08:21Z",
-                "open_issues": 72,
+                "open_issues": 73,
                 "owner": "graspnet",
                 "repo": "anygrasp_sdk",
-                "stars": 1072,
+                "stars": 1073,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -26441,7 +26978,7 @@
                 "open_issues": 28,
                 "owner": "graspnet",
                 "repo": "graspnet-baseline",
-                "stars": 1055,
+                "stars": 1056,
                 "topics": [
                   "3d",
                   "deep-learning",
@@ -26452,6 +26989,27 @@
                 ]
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "GraspGenX",
+              "description": "NVlabs/GraspGenX",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Code Release for GraspGenX",
+                "homepage": "https://graspgenx.github.io/",
+                "id": 1132990224,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-11-23T23:30:46Z",
+                "open_issues": 10,
+                "owner": "NVlabs",
+                "repo": "GraspGenX",
+                "stars": 328,
+                "topics": []
+              },
+              "first_seen": "2026-10-11T15:05:19.866Z"
             },
             {
               "node_type": "item",
@@ -26841,8 +27399,34 @@
                 "open_issues": 1,
                 "owner": "PKU-EPIC",
                 "repo": "GraspVLA",
-                "stars": 435,
+                "stars": 437,
                 "topics": []
+              },
+              "first_seen": "2026-08-28T20:25:12.124Z"
+            },
+            {
+              "node_type": "item",
+              "title": "graph-as-policy",
+              "description": "graph-robots/graph-as-policy",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "gap — graph as policy: compile language instructions into typed, verified robot skill graphs and execute them on simulators or real robots",
+                "homepage": null,
+                "id": 1264286435,
+                "language": "Python",
+                "license": "Apache-2.0",
+                "last_commit": "2026-11-23T05:50:36Z",
+                "open_issues": 3,
+                "owner": "graph-robots",
+                "repo": "graph-as-policy",
+                "stars": 235,
+                "topics": [
+                  "agents",
+                  "llm",
+                  "manipulation",
+                  "robotics"
+                ]
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
             },
@@ -26867,32 +27451,6 @@
                   "grasp-dataset",
                   "grasp-detection",
                   "large-language-models"
-                ]
-              },
-              "first_seen": "2026-08-28T20:25:12.124Z"
-            },
-            {
-              "node_type": "item",
-              "title": "graph-as-policy",
-              "description": "graph-robots/graph-as-policy",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "gap — graph as policy: compile language instructions into typed, verified robot skill graphs and execute them on simulators or real robots",
-                "homepage": null,
-                "id": 1264286435,
-                "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-23T05:50:36Z",
-                "open_issues": 3,
-                "owner": "graph-robots",
-                "repo": "graph-as-policy",
-                "stars": 232,
-                "topics": [
-                  "agents",
-                  "llm",
-                  "manipulation",
-                  "robotics"
                 ]
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -27721,7 +28279,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-11-03T13:45:29Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "yuechen0614",
                 "repo": "ET-SEED",
                 "stars": 71,
@@ -28223,7 +28781,7 @@
                 "open_issues": 5,
                 "owner": "zhouxian",
                 "repo": "FluidLab",
-                "stars": 261,
+                "stars": 262,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:12.124Z"
@@ -28393,7 +28951,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2019-11-12T21:14:51Z",
-                "open_issues": 2,
+                "open_issues": 1,
                 "owner": "lianghongzhuo",
                 "repo": "AudioPouring",
                 "stars": 9,
@@ -28702,7 +29260,29 @@
               "node_type": "item",
               "title": "hydrax",
               "description": "vincekurtz/hydrax",
-              "children": [],
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "PCEM-PO",
+                  "description": "hzyu17/PCEM-PO",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Proximal Cross Entropy Policy Optimization.",
+                    "homepage": null,
+                    "id": 1113308060,
+                    "language": "Python",
+                    "license": null,
+                    "last_commit": "2026-01-21T23:54:21Z",
+                    "open_issues": 0,
+                    "owner": "hzyu17",
+                    "repo": "PCEM-PO",
+                    "stars": 4,
+                    "topics": []
+                  },
+                  "first_seen": "2026-12-03T10:40:12.147Z"
+                }
+              ],
               "repo_info": {
                 "archived": false,
                 "description": "Sampling-based model predictive control on GPU with JAX/MJX",
@@ -28852,6 +29432,48 @@
             },
             {
               "node_type": "item",
+              "title": "contact_mcts",
+              "description": "machines-in-motion/contact_mcts",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Contact Planning for Object Manipulation via Monte Carlo Tree Search",
+                "homepage": null,
+                "id": 507654801,
+                "language": "Python",
+                "license": "BSD-3-Clause",
+                "last_commit": "2023-05-13T16:09:57Z",
+                "open_issues": 0,
+                "owner": "machines-in-motion",
+                "repo": "contact_mcts",
+                "stars": 16,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
+            },
+            {
+              "node_type": "item",
+              "title": "IMPACT",
+              "description": "JonasPflaume/IMPACT",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "IMPACT is an augmented-Lagrangian solver for fast Contact-implicit Trajectory Optimization. ",
+                "homepage": null,
+                "id": 1287131025,
+                "language": "C++",
+                "license": "MIT",
+                "last_commit": "2026-10-26T11:22:21Z",
+                "open_issues": 0,
+                "owner": "JonasPflaume",
+                "repo": "IMPACT",
+                "stars": 16,
+                "topics": []
+              },
+              "first_seen": "2026-12-03T10:40:12.147Z"
+            },
+            {
+              "node_type": "item",
               "title": "MultiFingerTrajOpt",
               "description": "UM-ARM-Lab/MultiFingerTrajOpt",
               "children": [
@@ -28924,7 +29546,7 @@
           ],
           "description": "Please also reference Learning-Github-Repos-Single arm/hand: In-hand Manipulation & Visuo(Tactile)",
           "node_type": "group",
-          "title": "TRAINING-FREE IN-HAND/GRIPPER MANIPULATION"
+          "title": "TRAINING-FREE IN-HAND/MULTI-ARMED/FINGERED MANIPULATION"
         },
         {
           "children": [
@@ -28944,7 +29566,7 @@
                 "open_issues": 2,
                 "owner": "zhaohengyin",
                 "repo": "lightning-grasp",
-                "stars": 233,
+                "stars": 234,
                 "topics": [
                   "dexterous-hand",
                   "dexterous-manipulation",
@@ -29091,7 +29713,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:09:59.857Z",
+    "last_updated": "2026-12-03T10:40:12.147Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Manipulation ",
@@ -29099,8 +29721,8 @@
       "id": 779565529,
       "language": "Python",
       "license": null,
-      "last_commit": "2026-11-13T02:25:26Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-02T10:04:07Z",
+      "open_issues": 0,
       "owner": "curieuxjy",
       "repo": "Awesome_Manipulation",
       "stars": 143,
@@ -29112,7 +29734,7 @@
         "robot-hand"
       ]
     },
-    "original_repository_sha": "cb639b962ed31f132d2757deb8f4fda2c6b5424f",
+    "original_repository_sha": "30e6c3f541bb8deba53d6ab17b5f360c53b907cd",
     "enhanced_repository": "enhansome/enhansome-Awesome_Manipulation",
     "enhanced_repository_description": null,
     "title": "Awesome Awesome_Manipulation with stars"
